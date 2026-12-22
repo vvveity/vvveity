@@ -1,6 +1,6 @@
 # Questions and answers
 
-[Back to the tour](../README.md)
+[Back to the overview](../README.md)
 
 **Is my token backed by the stock?**
 No. The stock token is what your token is priced in, like ETH on other launchpads. Your token is not a share and gives no claim on one.

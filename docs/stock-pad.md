@@ -1,6 +1,6 @@
 # Stock pad
 
-[stock.vvveity.com](https://stock.vvveity.com) · [Full docs](https://stock.vvveity.com/docs) · [Back to the tour](../README.md)
+[stock.vvveity.com](https://stock.vvveity.com) · [Full docs](https://stock.vvveity.com/docs) · [Back to the overview](../README.md)
 
 ![Stock pad](../assets/stock-pad.jpg)
 
@@ -22,12 +22,24 @@ A token lives on the chain it was launched on. There is no bridging.
 
 ## Launching
 
+![From an idea to a live pool: choose the chain, the engine and the pair, then sign. Buying is one transaction that goes from ETH to the tokenized stock to the new token.](../assets/launch-flow.jpg)
+
 1. Pick a chain and connect a wallet.
 2. Pick an engine, then a pair.
 3. Enter a name and a ticker. An image, a description and links are optional. On B20 this is the only chance to add them, because nobody owns the token afterwards.
 4. Read the risk checks and sign. Doppler asks for two signatures, B20 and Bankr for one.
 
 The wallet that launches is the creator and receives the creator's part of the fee.
+
+## What each engine promises
+
+| Engine | What you get |
+|---|---|
+| **B20** | A token with no owner, and liquidity that is burned at launch |
+| **Bankr** | Locked liquidity and a 2% wallet cap for the first day |
+| **Clanker** | A long list of stock and crypto pairs |
+| **Doppler** | A bonding curve that moves to a permanent pool |
+| **vvveity launcher** | A token with no owner, and liquidity that is burned at launch |
 
 ## Who receives the fee
 
@@ -49,6 +61,12 @@ The wallet that launches is the creator and receives the creator's part of the f
 A token priced in a stock token can only be bought with that stock token. The pad does this for you in one transaction, for example ETH → stock token → new token, and shows the route before you sign. Before it asks for a signature, it compares the quote with the known market price and simulates the transaction.
 
 You can also trade the same pools elsewhere, for example on Uniswap.
+
+## The numbers
+
+![Launchpad analytics on December 22, 2026: $1.28M total volume, 395 tokens launched, 14,258 trades, 2,247 unique traders.](../assets/stats.jpg)
+
+<sub>Captured on December 22, 2026. [See today's numbers](https://stock.vvveity.com/stats).</sub>
 
 ## Risks to know first
 

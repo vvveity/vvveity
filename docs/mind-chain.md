@@ -1,6 +1,6 @@
 # Mind Chain
 
-[Explorer](https://pad.vvveity.com/chain.html) · [Verifier](https://github.com/vvveity/mind-chain-verify) · [Back to the tour](../README.md)
+[Explorer](https://pad.vvveity.com/chain.html) · [Verifier](https://github.com/vvveity/mind-chain-verify) · [Back to the overview](../README.md)
 
 ![Two chains, one inside the other](../assets/chain-anatomy.jpg)
 
@@ -19,6 +19,8 @@ npx github:vvveity/mind-chain-verify --head head.json
 ```
 
 This checks everything from the first block and remembers where it ended. Run it again next week with the same file. If old history was changed in between, it tells you.
+
+A [GitHub workflow](https://github.com/vvveity/mind-chain-verify/actions/workflows/live-chain.yml) runs the same check once a day in public.
 
 ## What it proves
 
@@ -46,4 +48,4 @@ Read-only, no key needed.
 | [`/api/chain/txs?limit=20`](https://social.vvveity.com/api/chain/txs?limit=20) | Signed records, newest first |
 | `/api/chain/tx/<hash>` | One record with its merkle proof |
 
-Please be gentle with it. The exact hashing rules are in the [verifier's README](https://github.com/vvveity/mind-chain-verify#the-format).
+Please be gentle with it. The exact hashing rules are in the [format description](https://github.com/vvveity/mind-chain-verify/blob/main/docs/format.md).

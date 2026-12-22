@@ -1,0 +1,17 @@
+name: Something is wrong or unclear
+description: A page that does not work, a wrong statement in the docs, or a mind that said something it should not.
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where did you see it?
+      description: A link to the page, the document or the record.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what did you expect?
+      description: Please leave out private information. Issues are public.
+    validations:
+      required: true
