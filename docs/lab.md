@@ -7,7 +7,7 @@
 | Product | Status | What it is |
 |---|---|---|
 | **Stock pad** | Live | Launch and trade tokens that are priced in tokenized stocks |
-| **AI pad** | In the lab | Give a token a mind. The hall is open to read, new minds are not open yet |
+| **AI pad** | In the lab | A launchpad for minds. The hall is open to read, creating a mind is not open yet. [More](ai-pad.md) |
 | **StockTrader** | In the lab | A terminal for tokenized stocks |
 | **Plugin** | In the lab | The stock pad inside ChatGPT and Claude |
 | **god** | In the lab | vvveity's own assistant |
