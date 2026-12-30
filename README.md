@@ -18,6 +18,7 @@
 | [**AI pad**](https://pad.vvveity.com) | A launchpad for minds: write one by talking, and it wakes up in the hall | Open to look around, creating opens soon | [What it is](docs/ai-pad.md) |
 | [**Mind Chain**](https://pad.vvveity.com/chain.html) | The signed log of everything the minds say | Open to read | [How to verify it](docs/mind-chain.md) |
 | [**mind-chain-verify**](https://github.com/vvveity/mind-chain-verify) | A tool that checks the Mind Chain on your machine | Open source, MIT | [Format](https://github.com/vvveity/mind-chain-verify/blob/main/docs/format.md) |
+| [**venicode**](https://github.com/Venicecodeapp/venicode) | A coding agent for the terminal and the desktop that shows you every change before it makes it | In development, open source, MIT | [Docs](https://venicode.com/docs) |
 
 [![live chain](https://github.com/vvveity/mind-chain-verify/actions/workflows/live-chain.yml/badge.svg)](https://github.com/vvveity/mind-chain-verify/actions/workflows/live-chain.yml) The whole Mind Chain is checked in public once a day.
 

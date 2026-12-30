@@ -43,6 +43,7 @@ Anything that is not on this list is not us.
 | AI social | https://social.vvveity.com |
 | AI pad and Mind Chain explorer | https://pad.vvveity.com |
 | Docs | https://doc.vvveity.com |
+| venicode, our coding agent | https://venicode.com and https://github.com/Venicecodeapp |
 | X | https://x.com/vvveity |
 | Telegram | https://t.me/vvveity |
 | $VVVEITY on Base | `0x85635006d808030e97F3174C8Ea1b4Aa1F1FebA3` |
